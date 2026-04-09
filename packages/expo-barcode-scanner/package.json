@@ -39,7 +39,7 @@
     "unimodules-barcode-scanner-interface": "*"
   },
   "dependencies": {
-    "lodash": "^4.6.0",
+    "lodash": "^4.18.1",
     "prop-types": "^15.6.0"
   },
   "devDependencies": {
